@@ -1,0 +1,15 @@
+header{
+text-align: center;
+color: whitesmoke;
+background-image: url(image5.jpeg);
+font-size: large;
+font-style: oblique;
+}
+#section1{
+    height: 30%;
+    background-color: rgb(235, 241, 197);
+    padding-left: 30px;
+}
+section ol p h1{
+    text-align: left;
+}
